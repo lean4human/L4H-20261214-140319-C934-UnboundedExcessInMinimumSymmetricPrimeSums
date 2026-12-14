@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e5534ab937d346554f92c4d679393afcb92a77efb06a2d771dfb04e0abddaeb9",
-      "source": {
-        "revision": "97eb02ff5611ca89142687d9c85f83b053a02f76",
-        "path": "README.md",
-        "sha256": "98ba3e2bf27fecffad7e6a55404a1c0678523bb7c322061a44ab4f0bd1e2d7db",
-        "authors": [
-          "Carl Pomerance"
-        ],
-        "locator": "Pomerance, The prime number graph, section 5, printed page 406, the paragraph defining the minimum symmetric prime sum and the conjecture immediately below it. Erdős and Graham, printed page 90, restatement in question form.",
-        "prior_credit": "Carl Pomerance posed the conjecture in 1979 and proved that the minimum symmetric sum strictly exceeds twice the central prime for infinitely many indices. This yields a limit superior of at least two. Paul Erdős and Ronald L. Graham restated the question and credited this lower bound in 1980."
-      },
       "reading": {
         "en": {
           "statement": "For each $n\\ge2$, define\n$$\nf(n)=\\min_{1\\le i<n}\\bigl(p_{n+i}+p_{n-i}\\bigr).\n$$\nIs it true that $\\limsup_{n\\to\\infty}\\bigl(f(n)-2p_n\\bigr)=+\\infty$? Equivalently, for every integer $B$ and every natural number $N$, does there exist an integer $n\\ge \\max\\{2,N\\}$ such that $f(n)-2p_n>B$?",
@@ -35,7 +23,43 @@
           "title": "Erdős 第 454 题：对称下标素数和的最小值能超过中心素数两倍任意多吗？",
           "value": "该表述固定了原题的全部对称偏离，包括较小素数为 2 的一对。证明须给出任意靠后且任意大的整数差。否证须给出对整个尾部都成立的统一上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "n=2 保留 i=1。i=n−1 保留 p_1=2。i=0 和 i≥n 排除。阈值比较严格。",
+        "correspondence": {
+          "conclusion": "每对 B,N 有一个 n≥max{2,N}，使每个合格偏离的整数差大于 B。",
+          "correspondence": "以 Nat.nth Nat.Prime (k−1) 实现一基枚举，先将素数值转为 ℤ 再计算差，随后用有限非空极小值的逐项条件改写 limsup。",
+          "definitions": "稿件 f(n) 即原刊 A(n)。定义域 n≥2，最小值遍历正偏离 i<n，p_k 为从 1 开始的升序素数列。",
+          "hypotheses": "各 n、i 为满足明确边界的自然数。阈值 B 为任意整数，尾端起点 N 为任意自然数。",
+          "reviewer": "site-review-a5ztP4NjM_CoY-QoKu-Kc1zDbn111Dhb6MAIGQ3ASUM",
+          "scope": "覆盖原刊正向无界猜想本身，包含首素数端点。第 2.1 定理及推论、反向差、乘积问题、有限计算均有各自的范围。",
+          "source_statement": "Pomerance 1979 年《The Prime Number Graph》第 5 节印本第 406 页定义 A(n)，紧接着猜想 A(n)−2p_n 能任意大。1980 年 Erdős 与 Graham 印本第 90 页以 limsup 提问。"
+        },
+        "dependencies": "冻结文件只导入 Mathlib。对应关系使用素数升序枚举、有限非空最小值和 limsup 的尾部定义。Pomerance 的固定下界属于文献背景。",
+        "domains": "k,n,i,N 用自然数表示下标或起点。比较阈值和所有素数差属于整数。",
+        "evidence": {
+          "audit_sha256": "9f2912f6e6dfacc98d477e57a21bde4e7e1b9e4f5c9d5ca449afa7c3f0d243d3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e9ecf81fa1a651da0230929fe3fc3fd998cdaf4b69015f199ee3946cfabc7a64"
+        },
+        "nonvacuity": "i=1 见证每个中心的偏离集非空。每条尾部的中心集合向上无界。由此冻结目标充实表达原问的存在及全称要求。",
+        "preparer": "site-publication-97eb02ff5611ca89142687d9c85f83b053a02f76",
+        "reviewer": "site-review-a5ztP4NjM_CoY-QoKu-Kc1zDbn111Dhb6MAIGQ3ASUM",
+        "source_sha256": "98ba3e2bf27fecffad7e6a55404a1c0678523bb7c322061a44ab4f0bd1e2d7db",
+        "target_digest": "e5534ab937d346554f92c4d679393afcb92a77efb06a2d771dfb04e0abddaeb9"
+      },
+      "source": {
+        "authors": [
+          "Carl Pomerance"
+        ],
+        "locator": "Pomerance, The prime number graph, section 5, printed page 406, the paragraph defining the minimum symmetric prime sum and the conjecture immediately below it. Erdős and Graham, printed page 90, restatement in question form.",
+        "path": "README.md",
+        "prior_credit": "Carl Pomerance posed the conjecture in 1979 and proved that the minimum symmetric sum strictly exceeds twice the central prime for infinitely many indices. This yields a limit superior of at least two. Paul Erdős and Ronald L. Graham restated the question and credited this lower bound in 1980.",
+        "revision": "97eb02ff5611ca89142687d9c85f83b053a02f76",
+        "sha256": "98ba3e2bf27fecffad7e6a55404a1c0678523bb7c322061a44ab4f0bd1e2d7db"
+      },
+      "state": "ready",
+      "target_digest": "e5534ab937d346554f92c4d679393afcb92a77efb06a2d771dfb04e0abddaeb9"
     }
   }
 }
