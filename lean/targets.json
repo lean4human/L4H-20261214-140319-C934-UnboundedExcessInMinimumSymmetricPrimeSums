@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-140319-C934-UnboundedExcessInMinimumSymmetricPrimeSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e5534ab937d346554f92c4d679393afcb92a77efb06a2d771dfb04e0abddaeb9",
+      "source": {
+        "revision": "8c275fc3a5a4ce66bac6c7bebb66edc94c5bcecd",
+        "path": "README.md",
+        "sha256": "c0309ef13af537cac2e40340cce790921144f3c2486be57b60fc0f4a6d649c69",
+        "authors": [
+          "Carl Pomerance"
+        ],
+        "locator": "Pomerance, The prime number graph, section 5, printed page 406, the paragraph defining the minimum symmetric prime sum and the conjecture immediately below it. Erdős and Graham, printed page 90, restatement in question form.",
+        "prior_credit": "Carl Pomerance posed the conjecture in 1979 and proved that the minimum symmetric sum strictly exceeds twice the central prime for infinitely many indices. This yields a limit superior of at least two. Paul Erdős and Ronald L. Graham restated the question and credited this lower bound in 1980."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each $n\\ge2$, define\n$$\nf(n)=\\min_{1\\le i<n}\\bigl(p_{n+i}+p_{n-i}\\bigr).\n$$\nIs it true that $\\limsup_{n\\to\\infty}\\bigl(f(n)-2p_n\\bigr)=+\\infty$? Equivalently, for every integer $B$ and every natural number $N$, does there exist an integer $n\\ge \\max\\{2,N\\}$ such that $f(n)-2p_n>B$?",
+          "title": "Erdős Problem 454 on unbounded excess in minimum symmetric prime sums",
+          "value": "This formulation fixes the full range of symmetric offsets in the published question, including the pair whose smaller prime is two. A proof gives arbitrarily large signed excesses arbitrarily far out. A disproof bounds the minimum excess on a whole tail."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge2$，定义\n$$\nf(n)=\\min_{1\\le i<n}\\bigl(p_{n+i}+p_{n-i}\\bigr).\n$$\n问 $\\limsup_{n\\to\\infty}\\bigl(f(n)-2p_n\\bigr)=+\\infty$ 是否成立？等价地，对任意整数 $B$ 和任意自然数 $N$，是否都存在整数 $n\\ge \\max\\{2,N\\}$，使得 $f(n)-2p_n>B$？",
+          "title": "Erdős 第 454 题：对称下标素数和的最小值能超过中心素数两倍任意多吗？",
+          "value": "该表述固定了原题的全部对称偏离，包括较小素数为 2 的一对。证明须给出任意靠后且任意大的整数差。否证须给出对整个尾部都成立的统一上界。"
+        }
+      }
+    }
+  }
 }
