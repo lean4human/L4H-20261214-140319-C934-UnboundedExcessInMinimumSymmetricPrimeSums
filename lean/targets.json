@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "e5534ab937d346554f92c4d679393afcb92a77efb06a2d771dfb04e0abddaeb9",
       "source": {
-        "revision": "8c275fc3a5a4ce66bac6c7bebb66edc94c5bcecd",
+        "revision": "97eb02ff5611ca89142687d9c85f83b053a02f76",
         "path": "README.md",
-        "sha256": "c0309ef13af537cac2e40340cce790921144f3c2486be57b60fc0f4a6d649c69",
+        "sha256": "98ba3e2bf27fecffad7e6a55404a1c0678523bb7c322061a44ab4f0bd1e2d7db",
         "authors": [
           "Carl Pomerance"
         ],
